@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_partner_form_einvoice_refs" model="ir.ui.view">
+        <field name="name">res.partner.form.einvoice.refs</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='misc']/field[@name='ref']" position="attributes">
+                <attribute name="help">Written into e-invoices as buyer reference (BT-10). If empty, the value of the parent contact is used.</attribute>
+            </xpath>
+            <xpath expr="//group[@name='misc']/field[@name='ref']" position="after">
+                <field name="x_supplier_number"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

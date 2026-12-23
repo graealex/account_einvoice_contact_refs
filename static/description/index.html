@@ -1,0 +1,27 @@
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">E-Invoice References per Contact (BT-10, BT-29)</h2>
+        <h3 class="oe_slogan">Buyer reference and supplier number per contact in ZUGFeRD, XRechnung and Peppol BIS 3</h3>
+        <p>
+            One legal entity, several business units, each with its own routing value and its own
+            supplier number: this module lets every contact of a customer carry these values and
+            writes them into the e-invoice. Duplicating the customer is no longer needed.
+        </p>
+        <ul>
+            <li><b>BT-10 Buyer reference</b> is taken from the contact field "Reference".</li>
+            <li><b>BT-29 Seller identifier</b> is taken from the contact field "Supplier Number at Customer".</li>
+            <li>Both are read from the invoice contact first, then from its parents, up to the company.</li>
+            <li>
+                For customers whose invoice addresses carry different values, an order is only invoiced
+                to an invoice address with the same values as the contact it is placed on.
+            </li>
+        </ul>
+        <p>
+            Both fields are on the contact form, tab "Sales &amp; Purchase". Applies to customer invoices
+            and credit notes.
+        </p>
+        <p>
+            <b>Uninstalling the module deletes the field "Supplier Number at Customer" and its values.</b>
+        </p>
+    </div>
+</section>

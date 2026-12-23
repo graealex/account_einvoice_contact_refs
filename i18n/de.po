@@ -1,0 +1,94 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_einvoice_contact_refs
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 18:03+0000\n"
+"PO-Revision-Date: 2026-12-23 18:03+0000\n"
+"Last-Translator: \n"
+"Language-Team: none\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: account_einvoice_contact_refs
+#: model:ir.model,name:account_einvoice_contact_refs.model_account_edi_cii
+msgid "Base helpers for CII"
+msgstr "Basishilfsmittel für CII"
+
+#. module: account_einvoice_contact_refs
+#: model:ir.module.module,summary:base.module_account_einvoice_contact_refs
+msgid ""
+"Buyer reference (BT-10) and supplier number at the customer (BT-29) per "
+"contact in ZUGFeRD, XRechnung and Peppol BIS 3 invoices"
+msgstr ""
+"Käuferreferenz (BT-10) und Lieferantennummer beim Kunden (BT-29) je Kontakt "
+"in ZUGFeRD-, XRechnung- und Peppol-BIS-3-Rechnungen"
+
+#. module: account_einvoice_contact_refs
+#: model:ir.model,name:account_einvoice_contact_refs.model_res_partner
+msgid "Contact"
+msgstr "Kontakt"
+
+#. module: account_einvoice_contact_refs
+#: model:ir.model.fields,field_description:account_einvoice_contact_refs.field_account_edi_cii__display_name
+#: model:ir.model.fields,field_description:account_einvoice_contact_refs.field_account_edi_xml_ubl_bis3__display_name
+#: model:ir.model.fields,field_description:account_einvoice_contact_refs.field_account_move__display_name
+#: model:ir.model.fields,field_description:account_einvoice_contact_refs.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Anzeigename"
+
+#. module: account_einvoice_contact_refs
+#: model:ir.module.module,shortdesc:base.module_account_einvoice_contact_refs
+msgid "E-Invoice References per Contact (BT-10, BT-29)"
+msgstr "E-Rechnungsreferenzen je Kontakt (BT-10, BT-29)"
+
+#. module: account_einvoice_contact_refs
+#: model:ir.model.fields,field_description:account_einvoice_contact_refs.field_account_edi_cii__id
+#: model:ir.model.fields,field_description:account_einvoice_contact_refs.field_account_edi_xml_ubl_bis3__id
+#: model:ir.model.fields,field_description:account_einvoice_contact_refs.field_account_move__id
+#: model:ir.model.fields,field_description:account_einvoice_contact_refs.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: account_einvoice_contact_refs
+#: model:ir.model,name:account_einvoice_contact_refs.model_account_move
+msgid "Journal Entry"
+msgstr "Journalbuchung"
+
+#. module: account_einvoice_contact_refs
+#: model:ir.model.fields,help:account_einvoice_contact_refs.field_res_partner__x_supplier_number
+#: model:ir.model.fields,help:account_einvoice_contact_refs.field_res_users__x_supplier_number
+msgid ""
+"Number under which this customer lists your company as a supplier. It is "
+"written into e-invoices as seller identifier (BT-29). If empty, the value of"
+" the parent contact is used."
+msgstr ""
+"Nummer, unter der dieser Kunde Ihr Unternehmen als Lieferanten führt. Sie "
+"wird in E-Rechnungen als Verkäuferkennung (BT-29) ausgegeben. Ist das Feld "
+"leer, gilt der Wert des übergeordneten Kontakts."
+
+#. module: account_einvoice_contact_refs
+#: model:ir.model.fields,field_description:account_einvoice_contact_refs.field_res_partner__x_supplier_number
+#: model:ir.model.fields,field_description:account_einvoice_contact_refs.field_res_users__x_supplier_number
+msgid "Supplier Number at Customer"
+msgstr "Lieferantennummer beim Kunden"
+
+#. module: account_einvoice_contact_refs
+#: model:ir.model,name:account_einvoice_contact_refs.model_account_edi_xml_ubl_bis3
+msgid "UBL BIS Billing 3.0.12"
+msgstr "UBL BIS Billing 3.0.12"
+
+#. module: account_einvoice_contact_refs
+#: model_terms:ir.ui.view,arch_db:account_einvoice_contact_refs.view_partner_form_einvoice_refs
+msgid ""
+"Written into e-invoices as buyer reference (BT-10). If empty, the value of "
+"the parent contact is used."
+msgstr ""
+"Wird in E-Rechnungen als Käuferreferenz (BT-10) ausgegeben. Ist das Feld "
+"leer, gilt der Wert des übergeordneten Kontakts."
